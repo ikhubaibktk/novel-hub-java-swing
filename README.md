@@ -4,7 +4,7 @@
 
 A novel reading desktop app built as a second-semester Object-Oriented Programming project — 18 public-domain novels with real covers, accounts, reading progress, favorites, search and author publishing. No external libraries; everything is stored as plain `.txt` files.
 
-![Novel Hub preview — the 18 bundled novels](docs/preview.png)
+![Novel Hub preview — the 18 bundled novels](docs/preview-v2.png)
 
 ## Highlights
 
